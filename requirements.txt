@@ -3,7 +3,7 @@ chardet==4.0.0
 cycler==0.10.0
 DateTime==4.3
 et-xmlfile==1.0.1
-fpdf2==2.5.5
+fpdf2==2.8.8
 idna==2.10
 ipaddress==1.0.23
 jdcal==1.4.1
